@@ -1,11 +1,6 @@
-yfinance
-streamlit
+streamlit>=1.36
+yfinance>=0.2
 numpy
 pandas
-matplotlib
-scipy>=1.10.0
+scipy>=1.10
 plotly
-beautifulsoup4
-lxml
-requests
-json5
